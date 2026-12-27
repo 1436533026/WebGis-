@@ -1,0 +1,2053 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(邯郸学院西校区)",
+        "category": "milktea",
+        "desc": "邯郸学院西校区食堂一楼37号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.503345,
+          36.572355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "益禾堂(邯郸学院店)",
+        "category": "milktea",
+        "desc": "学院北路530(东院食堂2层)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507495,
+          36.574833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(邯郸学院东校区店)",
+        "category": "milktea",
+        "desc": "邯郸学院东校区食堂一楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507383,
+          36.574955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "吕小哥(邯郸学院店)",
+        "category": "milktea",
+        "desc": "学院北路530号万喜餐厅北楼梯二楼1号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507437,
+          36.575147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(育德路店)",
+        "category": "milktea",
+        "desc": "光明南大街天康中医院南侧1号门市",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498645,
+          36.578289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "吕小哥(邯郸二十八中店)",
+        "category": "milktea",
+        "desc": "水厂路与罗南街交叉口东60米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502887,
+          36.580681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(美的城店)",
+        "category": "milktea",
+        "desc": "美的城左西路3号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.495546,
+          36.565128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(水厂路店)",
+        "category": "milktea",
+        "desc": "水厂路163号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502701,
+          36.580998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "沪上阿姨鲜果茶(美的城店)",
+        "category": "milktea",
+        "desc": "美的城17号楼1层左西街11号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.495517,
+          36.564752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "沪上阿姨·精选茶饮(邯郸水厂路店)",
+        "category": "milktea",
+        "desc": "光明街水厂路西行100米路北",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497767,
+          36.581301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "蜜雪冰城(悦然广场店)",
+        "category": "milktea",
+        "desc": "美的城映秀路74号西楼一楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.492914,
+          36.565413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "沪上阿姨·精选茶饮(邯郸悦然广场店)",
+        "category": "milktea",
+        "desc": "南环路306号悦然广场1层C1015-1",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.491659,
+          36.5655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "阿水大杯茶(河北邯郸中华南大街店)",
+        "category": "milktea",
+        "desc": "浴新南街道中华南大街261号10号门市",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.489922,
+          36.575512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CoCo都可(邯郸悦然广场店)",
+        "category": "milktea",
+        "desc": "美的悦然广场1层",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.491425,
+          36.565475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "吕小哥(邯郸悦然广场店)",
+        "category": "milktea",
+        "desc": "北张庄镇南环路306号邯郸悦然广场1F-B1014-1号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.491325,
+          36.565325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "荷香手打柠檬茶(邯郸悦然广场店)",
+        "category": "milktea",
+        "desc": "南环立交桥与中华南大街交叉口东200米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.491375,
+          36.565225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CHAGEE霸王茶姬(河北邯郸美的悦然广场店)",
+        "category": "milktea",
+        "desc": "马庄乡东街社区南环路306号悦然广场1F-DJ-022",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.490924,
+          36.56557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "益禾堂(邯郸邯山区悦然广场店)",
+        "category": "milktea",
+        "desc": "南环路306号邯郸悦然广场1F层B1014号商铺",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.491075,
+          36.565075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "邯郸学院(西校区)食堂",
+        "category": "food",
+        "desc": "集贤路与湖光路交叉口东北80米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.503345,
+          36.572355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "嘉豫稻香鸭腿饭(邯郸学院食堂东二店)",
+        "category": "food",
+        "desc": "学院北路530号邯郸学院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507109,
+          36.574898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "邯郸学院东校区食堂",
+        "category": "food",
+        "desc": "学院北路530号邯郸学院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507525,
+          36.574975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "社区食堂",
+        "category": "food",
+        "desc": "学院北路97号院3号楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494925,
+          36.575375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "明仁医院餐厅",
+        "category": "food",
+        "desc": "滏河南大街361号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.506075,
+          36.581125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "熊家无二·朝鲜小饭堂(悦然广场店)",
+        "category": "food",
+        "desc": "北张庄镇南环路306号邯郸悦然广场1FA1004-1号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.490724,
+          36.565195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "肯德基(邯郸学院西校区店)",
+        "category": "food",
+        "desc": "光明南大街199号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.501575,
+          36.571025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "窑炉披萨",
+        "category": "food",
+        "desc": "罗城头街道光明南大街199号邯郸学院(西校区)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.501324,
+          36.57103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "特色手工水饺(工程大学店)",
+        "category": "food",
+        "desc": "康宁路与俭约路交叉口北20米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.501787,
+          36.57057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "味爱特麻辣烫拌(邯郸学院食堂西一楼店)",
+        "category": "food",
+        "desc": "罗城头街道光明南大街199号邯郸学院(西校区)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.503015,
+          36.572454
+          ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "正新鸡排(邯郸学院店)",
+        "category": "food",
+        "desc": "邯郸学院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.501101,
+          36.571018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "九九红麻辣串(学院店)",
+        "category": "food",
+        "desc": "邯郸河务局东门北80米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505175,
+          36.574483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "塔斯汀中国汉堡(邯郸市滏河南大街店)",
+        "category": "food",
+        "desc": "滏河南大街451号门市",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505347,
+          36.574499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "重庆私房菜(学院北路店)",
+        "category": "food",
+        "desc": "与滏河南大街金威写字楼506",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504477,
+          36.575461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "袁记云饺(邯郸学院店)",
+        "category": "food",
+        "desc": "学院北路516号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504602,
+          36.575433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "黄焖鸡米饭(金威写字楼店)",
+        "category": "food",
+        "desc": "学院北路508号金威写字楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504617,
+          36.575457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "德川酸菜鱼(学院北路店)",
+        "category": "food",
+        "desc": "学府路与滏河南大街交叉口西120米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504633,
+          36.575455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "重庆鸡公煲(金威写字楼店)",
+        "category": "food",
+        "desc": "学府路520号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505117,
+          36.575415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "小猪憨尼麻辣香锅",
+        "category": "food",
+        "desc": "学院北路530号邯郸学院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.506341,
+          36.575258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "天津灌汤小笼包(学院北路店)",
+        "category": "food",
+        "desc": "邯山区畜牧局256号院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504589,
+          36.576001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "陕西肉夹馍(学院北路店)",
+        "category": "food",
+        "desc": "学院北路520-2号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505425,
+          36.575775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "融柳大铁牛螺蛳粉(学院北路店)",
+        "category": "food",
+        "desc": "学院北路256号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504833,
+          36.576004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "0090汉堡工厂(邯郸学校1食堂2楼店)",
+        "category": "food",
+        "desc": "学院北路530号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507274,
+          36.574781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "老地方盖饭",
+        "category": "food",
+        "desc": "罗城头四号院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502005,
+          36.576274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "楊記武汉热干面",
+        "category": "food",
+        "desc": "学院北路鹏泰大厦赵一鸣广场第三排",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505606,
+          36.575898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "正新鸡排(邯郸学院北路店)",
+        "category": "food",
+        "desc": "学院北路鹏泰大厦(赵一鸣超市外东户)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505424,
+          36.57605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "香满堂特色盖浇饭",
+        "category": "food",
+        "desc": "学府路与滏河南大街交叉口东南160米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507548,
+          36.574931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "0090汉堡工厂(河北工程大学科信学院一食堂)",
+        "category": "food",
+        "desc": "罗城头街道光明南大街199号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498156,
+          36.574893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "京东便民站(河北工程大学科信学院服务站)",
+        "category": "express",
+        "desc": "罗城头街道光明南大街199号邯郸学院(西校区)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.500775,
+          36.569375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯郸邯山金威写字楼店)",
+        "category": "express",
+        "desc": "罗城头街道滏西南大街号金威园小区门口",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505236,
+          36.574658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "邮政驿站",
+        "category": "express",
+        "desc": "学府路与滏河南大街交叉口东南200米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.508075,
+          36.574775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "韵达快递(河北工程大学家属院店)",
+        "category": "express",
+        "desc": "光明街南头199号院工程大学院内",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497275,
+          36.573925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(电力小区店)",
+        "category": "express",
+        "desc": "罗城头街道电力小区20号楼2单元1楼中户",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.49629,
+          36.57125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "兔喜生活(罗兴公寓店)",
+        "category": "express",
+        "desc": "学院北路360号罗兴公寓",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498078,
+          36.575937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(罗城头四号院店)",
+        "category": "express",
+        "desc": "光明南大街347号罗城头四号院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.500405,
+          36.577327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(河北工程大学科信学院店)",
+        "category": "express",
+        "desc": "罗城头街道滏河南大街科信学院成学楼南侧",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.510636,
+          36.572451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "妈妈驿站",
+        "category": "express",
+        "desc": "博雅街与学府路交叉口西南320米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.510875,
+          36.572975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯郸邯山华天文苑店)",
+        "category": "express",
+        "desc": "罗城头街道育德路42号育德花园南院西行20米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504596,
+          36.578125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "拼多多驿站",
+        "category": "express",
+        "desc": "育德路57号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504175,
+          36.578525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "快递驿站(南环路店)",
+        "category": "express",
+        "desc": "美的时代城",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497575,
+          36.566375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(澜湾岛店)",
+        "category": "express",
+        "desc": "南堡乡澜湾岛19号楼二单元102",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.510425,
+          36.566525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯郸开元小区店)",
+        "category": "express",
+        "desc": "罗城头街道开元小区6号楼底商",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.493294,
+          36.570086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "圆通速递妈妈驿站(开元路店)",
+        "category": "express",
+        "desc": "邯郸开元小区12号楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.493294,
+          36.569288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(建安小区店)",
+        "category": "express",
+        "desc": "罗城头街道水厂路与居安街交叉口2号底商",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504407,
+          36.580346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯郸邯山农专家属院北门1号楼店)",
+        "category": "express",
+        "desc": "邯农高专生活区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.493024,
+          36.574967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "中国邮政(渚河路邮政所)",
+        "category": "express",
+        "desc": "滏河南大街与水厂路交叉口南40米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.506378,
+          36.580195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "多多驿站",
+        "category": "express",
+        "desc": "南环路与南环立交桥交叉口南100米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.493975,
+          36.566725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯钢罗三生活区店)",
+        "category": "express",
+        "desc": "马庄乡中华南大街254号邯钢罗三生活区20号楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.49196,
+          36.57169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "兔喜快递站",
+        "category": "express",
+        "desc": "广厦苑",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494387,
+          36.566177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "开元小区快递服务站",
+        "category": "express",
+        "desc": "邯郸开元小区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.492175,
+          36.569625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "菜鸟驿站(邯郸邯山罗城头三号院内店)",
+        "category": "express",
+        "desc": "罗城头街道罗城头3号院内一号楼三单元北面",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.49935,
+          36.58065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "顺丰速运(美的店)",
+        "category": "express",
+        "desc": "罗城头街道南环路364号广厦苑",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.493375,
+          36.566725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "罗三生活区妈妈驿站",
+        "category": "express",
+        "desc": "邯钢罗三生活区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.490314,
+          36.572607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "时刻便利店(邯郸学院西店)",
+        "category": "store",
+        "desc": "罗城头街道光明南大街199号邯郸学院(西校区)",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.500875,
+          36.570725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "鉴园自选超市",
+        "category": "store",
+        "desc": "滏河南大街与学院北路交叉口西南120米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505404,
+          36.574631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "滏河南大街451号门市",
+        "category": "store",
+        "desc": "滏河南大街与学府路交叉口西南120米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505375,
+          36.574675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "全时超市(金威写字楼3号楼店)",
+        "category": "store",
+        "desc": "滏河南大街与学府路交叉口西南100米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505303,
+          36.574934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "时刻便利店(金威写字楼店)",
+        "category": "store",
+        "desc": "滏河南大街443号金威写字楼1号楼1号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504474,
+          36.575468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店(工程大学店)",
+        "category": "store",
+        "desc": "科信学院公寓区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.507725,
+          36.573825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "新秀超市(美食林购物广场店)",
+        "category": "store",
+        "desc": "鹏泰大厦南门旁",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505367,
+          36.576125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店(矿院北门店)",
+        "category": "store",
+        "desc": "光明南大街181号院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498565,
+          36.575222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "天天鲜超市(光明南大街店)",
+        "category": "store",
+        "desc": "光明南大街181号院南门东北50米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498551,
+          36.575304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "明怡便利店",
+        "category": "store",
+        "desc": "河北工程大学家属院西门南160米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497034,
+          36.573272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "百佳超市(滏河南大街店)",
+        "category": "store",
+        "desc": "滏河南大街与学府路交叉口北100米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505898,
+          36.576656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "喜德福连锁便利超市(光明南大街店)",
+        "category": "store",
+        "desc": "水厂路建安一公司旁",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498541,
+          36.576009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "今百佳校园超市",
+        "category": "store",
+        "desc": "滏河南大街445号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.510209,
+          36.572435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "河北工程大学科信学院超市",
+        "category": "store",
+        "desc": "滏河南大街445号河北工程大学科信学院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.509725,
+          36.574425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "艳丽烟酒(仁茂大厦店)",
+        "category": "store",
+        "desc": "学院路北路135号仁茂大厦F1层",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497101,
+          36.575832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "易禾生鲜超市(育德花园南院店)",
+        "category": "store",
+        "desc": "育德花园南区北门旁",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504909,
+          36.578124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "超市(美的时代城店)",
+        "category": "store",
+        "desc": "左西街美的时代城6号楼B1层",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498775,
+          36.566425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "国妍烟酒副食",
+        "category": "store",
+        "desc": "育德路52号育德花园南院1号楼",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505147,
+          36.578151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "一分利烟酒(光明南大街店)",
+        "category": "store",
+        "desc": "罗城头五号院东区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498541,
+          36.5773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "金花超市(明怡路3号院店)",
+        "category": "store",
+        "desc": "罗城头街道明怡街三号院门口金华超市",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.495793,
+          36.574954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "利平超市(华天文苑店)",
+        "category": "store",
+        "desc": "育德路罗南街华天文苑底商49-2",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502962,
+          36.578531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "育安生活超市(华天文苑店)",
+        "category": "store",
+        "desc": "三医院家属院北门旁",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504108,
+          36.578531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利(育德路店)",
+        "category": "store",
+        "desc": "育德花园北物业楼8、9门市",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505381,
+          36.578336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "果蔬超市",
+        "category": "store",
+        "desc": "华天文苑西南门东南50米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502901,
+          36.578627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "育德超市",
+        "category": "store",
+        "desc": "育德路52号育德花园",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505659,
+          36.578361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "宜佳超市(南环路店)",
+        "category": "store",
+        "desc": "马庄乡美的时代城北小门商铺382-384号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497414,
+          36.56643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店(怡园街鸿博店)",
+        "category": "store",
+        "desc": "怡园街中华南小区15-4-1",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494872,
+          36.574628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "优选超市(左西街店)",
+        "category": "store",
+        "desc": "美的时代城左西街2号底商",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.496918,
+          36.566237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "盛祥便利店",
+        "category": "store",
+        "desc": "纺机六号院南门东80米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.497263,
+          36.577874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "澜湾岛6号楼超市",
+        "category": "store",
+        "desc": "博雅街与南连接线立交桥交叉口东240米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.511725,
+          36.567925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店",
+        "category": "store",
+        "desc": "学院北路97号院",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494675,
+          36.576142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店罗城头3号院店",
+        "category": "store",
+        "desc": "罗城头3号院西门南15米路东",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.499311,
+          36.579316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "易购超市",
+        "category": "store",
+        "desc": "滏河南大街与水厂路交叉口南140米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.50695,
+          36.57945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "百步一家便利店",
+        "category": "store",
+        "desc": "左西街时代城门口北边",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.496995,
+          36.564913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "澜湾岛阳光超市",
+        "category": "store",
+        "desc": "博雅街与南连接线立交桥交叉口东南320米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.511375,
+          36.566375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "林海生活超市水果",
+        "category": "store",
+        "desc": "农校小区南门东南60米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504787,
+          36.580555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "佳音超市(开元路店)",
+        "category": "store",
+        "desc": "邯郸开元小区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.492567,
+          36.569253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "美食林时刻便利店(明仁店)",
+        "category": "store",
+        "desc": "水厂路154号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504417,
+          36.580909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "果美时刻便利连锁澜湾岛店",
+        "category": "store",
+        "desc": "博雅街与南连接线立交桥交叉口东400米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.513025,
+          36.567275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "邯郸市邯山区讯猫智能便利店",
+        "category": "store",
+        "desc": "水厂路239号明仁医院西侧",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.505453,
+          36.580834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "邯郸市瑞天图文广告装饰有限公司",
+        "category": "print",
+        "desc": "学院路256号图文打印中心",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.504649,
+          36.575919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "YaYa图文广告",
+        "category": "print",
+        "desc": "学院北路与光明南大街交叉口西南角",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498423,
+          36.575923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "丫丫图文",
+        "category": "print",
+        "desc": "罗城头五号院东区",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498382,
+          36.576346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "光明文印(光明南大街店)",
+        "category": "print",
+        "desc": "光明南大街163号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.498569,
+          36.576723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "锦都图文广告有限公司",
+        "category": "print",
+        "desc": "仁茂大厦北门西60米",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.496745,
+          36.576004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "青之蓝数码快印",
+        "category": "print",
+        "desc": "育德路与罗南街交叉口",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.502883,
+          36.578536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "龙鑫图文广告",
+        "category": "print",
+        "desc": "学院北路109号龙鑫图文广告",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.496451,
+          36.576002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "旭彩广告图文",
+        "category": "print",
+        "desc": "滏河南大街395号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.506107,
+          36.57861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "立天文印",
+        "category": "print",
+        "desc": "文秀路与怡园街交叉口",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494826,
+          36.57473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "工大图印(学院北路97号院店)",
+        "category": "print",
+        "desc": "学院北路97号院4号楼东门旁",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494896,
+          36.574908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "力拓图文广告",
+        "category": "print",
+        "desc": "滏河南大街385号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.50624,
+          36.579231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "理想图文广告(光明南大街店)",
+        "category": "print",
+        "desc": "光明南大街水厂路与路口向东50米罗城头3号院2栋",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.499339,
+          36.579613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "宏伟复印",
+        "category": "print",
+        "desc": "中华南大街247号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.490012,
+          36.575946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "强达广告",
+        "category": "print",
+        "desc": "光明南大街罗城头村西口东行20米路南",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.499882,
+          36.58304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "红狐图文广告",
+        "category": "print",
+        "desc": "水厂西路13-2号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.494951,
+          36.581424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "中天图文天之雨数字印刷",
+        "category": "print",
+        "desc": "滏河南大街341-6号",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.506692,
+          36.584097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "爱萝卜便民打印(悦然广场店)",
+        "category": "print",
+        "desc": "美的城",
+        "price": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.490475,
+          36.564275
+        ]
+      }
+    }
+  ]
+}

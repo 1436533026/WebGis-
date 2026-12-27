@@ -1,0 +1,64 @@
+/* ============================================================
+   style.css —— 页面样式
+   知识点：CSS 控制"长什么样"，HTML 控制"有什么"，JS 控制"怎么动"
+   ============================================================ */
+
+/* 去掉浏览器默认边距，让页面铺满整个屏幕 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Microsoft YaHei", sans-serif; /* 中文字体 */
+  display: flex;        /* 弹性布局：让侧边栏和地图左右并排 */
+  height: 100vh;        /* vh = 视口高度，100vh 就是占满整个屏幕 */
+}
+
+/* ---------- 左侧边栏 ---------- */
+#sidebar {
+  width: 260px;             /* 侧边栏宽度 */
+  background: #2c3e50;      /* 深蓝色背景 */
+  color: #fff;
+  padding: 20px;
+  overflow-y: auto;         /* 内容太多时可以滚动 */
+}
+
+#sidebar h1 { font-size: 20px; margin-bottom: 6px; }
+#sidebar p.sub { font-size: 12px; color: #aab; margin-bottom: 20px; }
+
+/* 每个筛选按钮 */
+.filter-btn {
+  display: block;           /* 块级元素：每个按钮占一行 */
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3d566e;
+  color: #fff;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;          /* 鼠标放上去变成小手 */
+  transition: background 0.2s;
+}
+.filter-btn:hover { background: #4a6785; }
+
+/* 被选中（高亮）的按钮：JS 会给按钮加上 .active 这个类 */
+.filter-btn.active { background: #e67e22; }
+
+/* 按钮前面的小圆点（分类颜色） */
+.dot {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+/* 侧边栏底部的统计信息 */
+#stats { margin-top: 20px; font-size: 12px; color: #8899aa; line-height: 1.8; }
+
+/* ---------- 右侧地图 ---------- */
+#map { flex: 1; }           /* flex:1 = 剩下的宽度全给地图 */
+
+/* ---------- 弹窗里的样式 ---------- */
+.popup-title { font-weight: bold; font-size: 14px; margin-bottom: 4px; }
+.popup-desc  { font-size: 12px; color: #555; }
+.popup-price { font-size: 12px; color: #e67e22; margin-top: 4px; }
